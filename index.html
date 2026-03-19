@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luca Sanguinetti — Desarrollador</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    
+    <nav>
+      <div class="nav-logo">Luca <span>Sanguinetti</span></div>
+      <ul>
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a href="#skills">Tecnologías</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="wrap">
+        <div class="label">Disponible para trabajar · Montevideo, Uruguay</div>
+        <h1>Hola, soy Luca —<br>desarrollador <em>full-stack</em><br>en formación.</h1>
+        <p class="hero-bio">Estudio Analista en TI en ORT Uruguay y construyo aplicaciones web reales mientras aprendo. Me gustan los proyectos con propósito, el código limpio y el café bien cargado.</p>
+        <div class="btn-row">
+          <a href="#proyectos" class="btn btn-dark">Ver proyectos</a>
+          <a href="#contacto" class="btn btn-outline">Contactarme</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+      <div class="wrap">
+        <div class="label">Sobre mí</div>
+        <h2>Un poco sobre quién soy</h2>
+        <div class="inner">
+          <div class="sobre-text">
+            <p>Tengo 21 años y estoy en el último año de Analista en TI en ORT Uruguay, donde también obtuve el título de Programador Web.</p>
+            <p>Trabajo como Comercial Administrativo en Aseguros mientras termino la carrera, lo que me dio perspectiva práctica de cómo el software resuelve problemas reales en empresas.</p>
+            <p>Fuera de la pantalla: anime, cultura japonesa y el gym. Inglés C1 CAE — documentación técnica en inglés no es problema.</p>
+          </div>
+          <div class="cards">
+            <div class="card"><div class="card-icon">🎓</div><div><strong>ORT Uruguay</strong><span>Analista en TI · Último año en curso</span></div></div>
+            <div class="card"><div class="card-icon">🌐</div><div><strong>Inglés C1 CAE</strong><span>Cambridge Advanced English</span></div></div>
+            <div class="card"><div class="card-icon">📍</div><div><strong>Montevideo, Uruguay</strong><span>Disponible presencial y remoto</span></div></div>
+            <div class="card"><div class="card-icon">☕</div><div><strong>Aprendizaje constante</strong><span>Construyo proyectos reales para crecer</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="label">Tecnologías</div>
+        <h2>Con qué trabajo</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <div class="skill-group-name">Frontend</div>
+            <div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span></div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-name">Backend</div>
+            <div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span><span class="tag">JWT / Auth</span><span class="tag">Java</span></div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-name">Bases de datos</div>
+            <div class="tags"><span class="tag">SQL Server</span><span class="tag">MongoDB</span></div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-name">Entorno & Tools</div>
+            <div class="tags"><span class="tag">Git / GitHub</span><span class="tag">Linux / Ubuntu</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos">
+      <div class="wrap">
+        <div class="label">Proyectos</div>
+        <h2>Lo que he construido</h2>
+        <div class="projects-grid">
+
+          <div class="pcard wide">
+            <div>
+              <div class="ptype">Proyecto personal</div>
+              <div class="pname big" style="margin-top:6px;">Spendio</div>
+              <p class="pdesc" style="margin-top:8px;">Tracker de gastos personales con autenticación completa, CRUD de transacciones y gestión de categorías. Construido de cero con arquitectura profesional.</p>
+              <div class="pstack" style="margin-top:12px;"><span class="stag">React</span><span class="stag">Node.js</span><span class="stag">Express</span><span class="stag">SQL Server</span><span class="stag">JWT</span><span class="stag">bcrypt</span></div>
+            </div>
+            <ul class="pbullets">
+              <li>REST API completa con autenticación JWT y hashing de contraseñas.</li>
+              <li>Schema relacional en SQL Server para transacciones, categorías y usuarios.</li>
+              <li>Resolución de compatibilidad del driver SQL Server en Linux/Ubuntu.</li>
+              <li>Frontend en React con CRUD completo y manejo de estados.</li>
+            </ul>
+          </div>
+
+          <div class="pcard">
+            <div class="ptype">Obligatorio universitario</div>
+            <div class="pname">Sistema de Gestión de Peajes</div>
+            <p class="pdesc">App web para administrar tránsitos y tarifas por tipo de vehículo, con dashboard para conductores. Obligatorio de Desarrollo de Aplicaciones en ORT.</p>
+            <div class="pstack"><span class="stag">Java</span><span class="stag">HTML</span><span class="stag">CSS</span><span class="stag">JavaScript</span></div>
+          </div>
+
+          <div class="pcard">
+            <div class="ptype">Herramienta</div>
+            <div class="pname">OCR Auto-Fill · Cédulas UY</div>
+            <p class="pdesc">Extrae texto de cédulas uruguayas con OCR y completa formularios automáticamente. Sin servidor ni APIs pagas.</p>
+            <div class="pstack"><span class="stag">Tesseract.js</span><span class="stag">JavaScript</span><span class="stag">Browser API</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia">
+      <div class="wrap">
+        <div class="label">Experiencia</div>
+        <h2>Dónde he trabajado</h2>
+        <div class="exp">
+          <div class="exp-date">
+            <strong>Actual</strong>
+            Sep. 2025 — Hoy<br>Montevideo
+          </div>
+          <div>
+            <div class="exp-role">Comercial Administrativo</div>
+            <div class="exp-co">Aseguros</div>
+            <div class="exp-desc">Cotización y emisión de pólizas mediante sistemas de gestión. Atención y seguimiento de clientes por múltiples canales. Carga de registros en base de datos — lo que me dio perspectiva real de cómo el software opera en entornos empresariales.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <div class="wrap">
+        <div class="label">Contacto</div>
+        <h2>¿Hablamos <em>en persona</em>?</h2>
+        <p class="contact-sub">Estoy buscando mi primer rol como desarrollador. Si tenés algo en mente, escribime.</p>
+        <div class="contact-row">
+          <a href="mailto:eduardolucasanguinetti@protonmail.com" class="cbtn cbtn-fill">✉ eduardolucasanguinetti@protonmail.com</a>
+          <a href="https://www.linkedin.com/in/lucasanguinettical/" target="_blank" class="cbtn cbtn-ghost">LinkedIn →</a>
+          <a href="https://github.com/sanguinettiluca" target="_blank" class="cbtn cbtn-ghost">GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 · Luca Sanguinetti</span>
+      <div class="f-logo">Luca <em>S.</em></div>
+    </footer>
+  </body>
+</html>
